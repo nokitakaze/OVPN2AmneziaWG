@@ -15,5 +15,5 @@ sudo apt update --yes
 sudo apt install --yes software-properties-common apt-transport-https
 sudo add-apt-repository -y ppa:amnezia/ppa
 
-apt update --yes
-apt install --yes amneziawg
+sudo apt update --yes
+sudo apt install --yes amneziawg
